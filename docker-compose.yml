@@ -1,0 +1,14 @@
+# Local PostgreSQL for development and tests. POSTGRES_PASSWORD must come from the environment (no default).
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: example-user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in your environment}
+      POSTGRES_DB: shop
+    ports:
+      - '5432:5432'
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+volumes:
+  dbdata:

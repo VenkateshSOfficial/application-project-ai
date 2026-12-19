@@ -1,0 +1,56 @@
+.home {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.grid {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #eef2f6;
+  border-radius: 4px;
+}
+.name {
+  font-size: 1rem;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.rating {
+  margin: 0;
+  color: var(--muted);
+}
+.price {
+  margin: 0;
+  font-weight: 700;
+}
+.add {
+  margin-top: auto;
+  background: var(--primary);
+  color: var(--primary-text);
+  border: 0;
+  border-radius: 4px;
+  padding: 0.55rem;
+  font-weight: 600;
+}
+.empty {
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 1.1rem;
+}
